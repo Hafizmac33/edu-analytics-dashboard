@@ -1,0 +1,18 @@
+# EduAtlas — systemd service
+# Install:  cp deploy/eduatlas.service /etc/systemd/system/
+#           systemctl daemon-reload && systemctl enable --now eduatlas
+
+[Unit]
+Description=EduAtlas dashboard (Dash + Gunicorn)
+After=network.target
+
+[Service]
+User=www-data
+Group=www-data
+WorkingDirectory=/var/www/eduatlas
+ExecStart=/var/www/eduatlas/.venv/bin/gunicorn app:server --bind 127.0.0.1:8050 --workers 2 --timeout 120
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target

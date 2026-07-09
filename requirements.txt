@@ -1,0 +1,10 @@
+# EduAtlas — Bangladesh Education Analytics Dashboard
+# Python 3.10+ recommended
+
+dash>=2.18,<5          # app framework (tested on Dash 4.x, compatible with 2.18+/3.x)
+plotly>=5.24           # figures (tested on 6.x)
+pandas>=2.2            # data wrangling (tested on 3.x)
+openpyxl>=3.1          # reads the source .xlsx on first run
+
+# --- optional: production server -------------------------------------------
+# gunicorn>=21.2       # run with: gunicorn app:server -b 0.0.0.0:8050
