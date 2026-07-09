@@ -129,5 +129,3 @@ KPIs, charts, map and table can never disagree:
 
 Internal analytics project. Verify the data licence with the registry
 publisher before redistributing the dataset.
-
-gunicorn>=21.2
